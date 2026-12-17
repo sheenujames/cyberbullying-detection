@@ -1,0 +1,15 @@
+language,category,positive_count
+english,insult,508
+english,threat,348
+english,violence,313
+english,hate,392
+english,sexual_harassment,392
+english,sexual_abuse,409
+english,profanity,111
+tanglish,insult,690
+tanglish,threat,447
+tanglish,violence,477
+tanglish,hate,394
+tanglish,sexual_harassment,356
+tanglish,sexual_abuse,335
+tanglish,profanity,782
